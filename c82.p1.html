@@ -1,0 +1,24 @@
+<html>
+    <head>
+        <title>replit</title>
+    </head>
+    <body>
+        <h2>javascript string method</h2>
+        <p> search a string for "doing", display the poition of the match and replace the word "how are" with "how are you" and display</p>
+        <p id="search_result"></p>
+        <p id="replace_result"></p>
+        <p id="string_result"></p>
+
+        <script>
+            var str = "hello how are you doing for the day";
+            var search_result = str.search("doing");
+            var txt = str.replace("how are" , "how are you")
+            var x = 64;
+            var y = 21;
+            document.getElementById("search_result").innerHTML = search_result;
+            document.getElementById("replace_result").innerHTML = txt;
+
+            document.getElementById("string_result").innerHTML = String(x)+String(y); 
+        </script>
+    </body>
+</html>
